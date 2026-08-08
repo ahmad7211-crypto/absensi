@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Absensi Sekolah QR Code & RFID",
+  "description": "Sistem presensi sekolah modern berbasis QR Code, RFID, notifikasi WhatsApp, dashboard wali kelas, manajemen perizinan, dan laporan lengkap.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
